@@ -11,7 +11,11 @@ to make this project i have used some progarmming patterns, I used the following
 
 # ScriptableObjects
 I made it very easy to adjust the looks off an class via an scriptableObject, the Scriptable object script is Called House.
-
+Currently the object I made and used is called houseInfos, in the Object you can add and edit the color and pngs of several things:
+House Bubbles Color: the color of the particle bubbles in the slider
+House Bar Color: the color of the liquid
+House Bar Top Color: the color of the top of the liquid (the slider handle)
+House Textures: The logos of the class
+House Shields: The pictures of the shields
 ![Screenshot (509)](https://github.com/user-attachments/assets/2e8eb53d-1087-4848-a116-04a690ec7581)
-
-Currently the object I made and used is called houseInfos, in the Object you can 
+Since the image select works with an index, every number is a different class. So everything at number 1 is one class, so is number 2, 3,4 etc.

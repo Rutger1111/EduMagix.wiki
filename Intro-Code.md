@@ -19,6 +19,7 @@ this script handles basicly everything that comes in and out, you can send data 
 the same as TcpServer but checks whether input is an class or not, if it is it will register the newly acquired data and send it over to the sllidersetter.
 ####ClientHandler
 this script basiccally puts everything that comes in as an command for the executecommandsystem to execute
+
 # ScriptableObjects
 I made it very easy to adjust the looks off an class via an scriptableObject, the Scriptable object script is Called House.
 Currently the object I made and used is called houseInfos, in the Object you can add and edit the color and pngs of several things:

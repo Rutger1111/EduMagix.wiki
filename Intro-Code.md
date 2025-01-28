@@ -12,9 +12,13 @@ to make this project i have used some progarmming patterns, I used the following
 ## server and client
 The scripts called TcpServer and Client are essentially the same, but the difference is how they are set up
 ### TcpServer.cs
-The script isnt that special, but there are basic functions to easily send data to the client at the buttom off the script, such as
-### serverHandler
-
+The script isnt that special, but there are basic functions to easily send data to the client at the buttom off the script, such as SendClass().
+#### serverHandler
+this script handles basicly everything that comes in and out, you can send data to client via here and when an message comes in it handles that and calls other functions/scripts
+###Client
+the same as TcpServer but checks whether input is an class or not, if it is it will register the newly acquired data and send it over to the sllidersetter.
+####ClientHandler
+this script basiccally puts everything that comes in as an command for the executecommandsystem to execute
 # ScriptableObjects
 I made it very easy to adjust the looks off an class via an scriptableObject, the Scriptable object script is Called House.
 Currently the object I made and used is called houseInfos, in the Object you can add and edit the color and pngs of several things:

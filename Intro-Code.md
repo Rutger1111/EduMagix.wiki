@@ -18,4 +18,5 @@ House Bar Top Color: the color of the top of the liquid (the slider handle)
 House Textures: The logos of the class
 House Shields: The pictures of the shields
 ![Screenshot (509)](https://github.com/user-attachments/assets/2e8eb53d-1087-4848-a116-04a690ec7581)
+
 Since the image select works with an index, every number is a different class. So everything at number 1 is one class, so is number 2, 3,4 etc.

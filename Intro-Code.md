@@ -2,8 +2,11 @@
 here I explain how to use the code,
 
 # Architexture
-(coming soon : class diagram), this project consist of around 30 scripts each doing specific thing, that way searching where to do stuff is quite easy.
+
+this project consist of around 30 scripts each doing specific thing, that way searching where to do stuff is quite easy.
 to make this project i have used some progarmming patterns, I used the following patterns: the command pattern, Singleton.
+
+![Screenshot (510)](https://github.com/user-attachments/assets/6444eeb2-d036-4f9a-8fdd-6da6a1a1e489)
 
 
 # Scripts
